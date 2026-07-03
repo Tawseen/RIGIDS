@@ -1,0 +1,22 @@
+# FiveM runtime
+cache/
+logs/
+db/
+
+# txAdmin
+txData/
+txData.default/
+
+# artifacts
+artifact/
+
+# generated files
+tree.txt
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
