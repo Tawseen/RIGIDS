@@ -1,0 +1,70 @@
+{"level":"debug","message":"Marketplace service started","module":"marketplace","timestamp":"2026-07-03T17:45:33.280Z"}
+{"level":"debug","message":"Call service started","module":"calls","timestamp":"2026-07-03T17:45:33.283Z"}
+{"level":"debug","message":"Player Service started","module":"player","timestamp":"2026-07-03T17:45:33.283Z"}
+{"level":"info","message":"Loading QBX bridge....","timestamp":"2026-07-03T17:45:33.283Z"}
+{"level":"info","message":"QBX bridge initialized","timestamp":"2026-07-03T17:45:33.283Z"}
+{"level":"debug","message":"Boot service started","module":"boot","timestamp":"2026-07-03T17:45:33.284Z"}
+{"level":"debug","message":"Messages service started","module":"messages","timestamp":"2026-07-03T17:45:33.284Z"}
+{"level":"debug","message":"Notes service started","module":"notes","timestamp":"2026-07-03T17:45:33.285Z"}
+{"level":"debug","message":"Contacts service started","module":"contact","timestamp":"2026-07-03T17:45:33.285Z"}
+{"level":"debug","message":"Photo service started","module":"photo","timestamp":"2026-07-03T17:45:33.307Z"}
+{"level":"debug","message":"Twitter service started","module":"twitter","timestamp":"2026-07-03T17:45:33.307Z"}
+{"level":"debug","message":"Match service started","module":"match","timestamp":"2026-07-03T17:45:33.308Z"}
+{"level":"debug","message":"Beginning database schema validation","module":"boot","timestamp":"2026-07-03T17:45:34.527Z"}
+{"level":"info","message":"Successfully started","timestamp":"2026-07-03T17:45:34.530Z"}
+{"level":"info","message":"Executed query (SELECT COUNT(*) as count\n                       FROM information_schema.tables\n                       WHERE table_schema = ?\n                         AND table_name = ? [\"Qbox_47F25C\",\"players\"]) in 169.9571ms'","module":"DBInterface","timestamp":"2026-07-03T17:45:34.698Z"}
+{"level":"info","message":"Executed query (SHOW COLUMNS IN players []) in 15.4763ms'","module":"DBInterface","timestamp":"2026-07-03T17:45:34.714Z"}
+{"level":"debug","message":"Database schema successfully validated","module":"boot","timestamp":"2026-07-03T17:45:34.714Z"}
+{"level":"debug","message":"Marketplace service started","module":"marketplace","timestamp":"2026-07-03T20:17:28.972Z"}
+{"level":"debug","message":"Call service started","module":"calls","timestamp":"2026-07-03T20:17:28.974Z"}
+{"level":"debug","message":"Player Service started","module":"player","timestamp":"2026-07-03T20:17:28.975Z"}
+{"level":"info","message":"Loading QBX bridge....","timestamp":"2026-07-03T20:17:28.975Z"}
+{"level":"info","message":"QBX bridge initialized","timestamp":"2026-07-03T20:17:28.975Z"}
+{"level":"debug","message":"Boot service started","module":"boot","timestamp":"2026-07-03T20:17:28.975Z"}
+{"level":"debug","message":"Messages service started","module":"messages","timestamp":"2026-07-03T20:17:28.976Z"}
+{"level":"debug","message":"Notes service started","module":"notes","timestamp":"2026-07-03T20:17:28.976Z"}
+{"level":"debug","message":"Contacts service started","module":"contact","timestamp":"2026-07-03T20:17:28.976Z"}
+{"level":"debug","message":"Photo service started","module":"photo","timestamp":"2026-07-03T20:17:28.992Z"}
+{"level":"debug","message":"Twitter service started","module":"twitter","timestamp":"2026-07-03T20:17:28.993Z"}
+{"level":"debug","message":"Match service started","module":"match","timestamp":"2026-07-03T20:17:28.993Z"}
+{"level":"debug","message":"Beginning database schema validation","module":"boot","timestamp":"2026-07-03T20:17:30.088Z"}
+{"level":"info","message":"Successfully started","timestamp":"2026-07-03T20:17:30.091Z"}
+{"level":"info","message":"Executed query (SELECT COUNT(*) as count\n                       FROM information_schema.tables\n                       WHERE table_schema = ?\n                         AND table_name = ? [\"Qbox_47F25C\",\"players\"]) in 159.1551ms'","module":"DBInterface","timestamp":"2026-07-03T20:17:30.248Z"}
+{"level":"info","message":"Executed query (SHOW COLUMNS IN players []) in 35.5961ms'","module":"DBInterface","timestamp":"2026-07-03T20:17:30.284Z"}
+{"level":"debug","message":"Database schema successfully validated","module":"boot","timestamp":"2026-07-03T20:17:30.284Z"}
+{"level":"debug","message":"Marketplace service started","module":"marketplace","timestamp":"2026-07-03T20:40:51.526Z"}
+{"level":"debug","message":"Call service started","module":"calls","timestamp":"2026-07-03T20:40:51.529Z"}
+{"level":"debug","message":"Player Service started","module":"player","timestamp":"2026-07-03T20:40:51.529Z"}
+{"level":"info","message":"Loading QBX bridge....","timestamp":"2026-07-03T20:40:51.529Z"}
+{"level":"info","message":"QBX bridge initialized","timestamp":"2026-07-03T20:40:51.530Z"}
+{"level":"debug","message":"Boot service started","module":"boot","timestamp":"2026-07-03T20:40:51.530Z"}
+{"level":"debug","message":"Messages service started","module":"messages","timestamp":"2026-07-03T20:40:51.530Z"}
+{"level":"debug","message":"Notes service started","module":"notes","timestamp":"2026-07-03T20:40:51.531Z"}
+{"level":"debug","message":"Contacts service started","module":"contact","timestamp":"2026-07-03T20:40:51.531Z"}
+{"level":"debug","message":"Photo service started","module":"photo","timestamp":"2026-07-03T20:40:51.553Z"}
+{"level":"debug","message":"Twitter service started","module":"twitter","timestamp":"2026-07-03T20:40:51.553Z"}
+{"level":"debug","message":"Match service started","module":"match","timestamp":"2026-07-03T20:40:51.554Z"}
+{"level":"debug","message":"Beginning database schema validation","module":"boot","timestamp":"2026-07-03T20:40:53.278Z"}
+{"level":"info","message":"Successfully started","timestamp":"2026-07-03T20:40:53.282Z"}
+{"level":"info","message":"Executed query (SELECT COUNT(*) as count\n                       FROM information_schema.tables\n                       WHERE table_schema = ?\n                         AND table_name = ? [\"Qbox_47F25C\",\"players\"]) in 336.9768ms'","module":"DBInterface","timestamp":"2026-07-03T20:40:53.616Z"}
+{"level":"info","message":"Executed query (SHOW COLUMNS IN players []) in 56.6882ms'","module":"DBInterface","timestamp":"2026-07-03T20:40:53.674Z"}
+{"level":"debug","message":"Database schema successfully validated","module":"boot","timestamp":"2026-07-03T20:40:53.674Z"}
+{"level":"debug","message":"1 failed to unload, likely was never loaded in the first place.","module":"player","timestamp":"2026-07-03T20:45:01.773Z"}
+{"level":"debug","message":"Marketplace service started","module":"marketplace","timestamp":"2026-07-03T21:33:27.712Z"}
+{"level":"debug","message":"Call service started","module":"calls","timestamp":"2026-07-03T21:33:27.714Z"}
+{"level":"debug","message":"Player Service started","module":"player","timestamp":"2026-07-03T21:33:27.715Z"}
+{"level":"info","message":"Loading QBX bridge....","timestamp":"2026-07-03T21:33:27.715Z"}
+{"level":"info","message":"QBX bridge initialized","timestamp":"2026-07-03T21:33:27.715Z"}
+{"level":"debug","message":"Boot service started","module":"boot","timestamp":"2026-07-03T21:33:27.716Z"}
+{"level":"debug","message":"Messages service started","module":"messages","timestamp":"2026-07-03T21:33:27.716Z"}
+{"level":"debug","message":"Notes service started","module":"notes","timestamp":"2026-07-03T21:33:27.717Z"}
+{"level":"debug","message":"Contacts service started","module":"contact","timestamp":"2026-07-03T21:33:27.717Z"}
+{"level":"debug","message":"Photo service started","module":"photo","timestamp":"2026-07-03T21:33:27.735Z"}
+{"level":"debug","message":"Twitter service started","module":"twitter","timestamp":"2026-07-03T21:33:27.735Z"}
+{"level":"debug","message":"Match service started","module":"match","timestamp":"2026-07-03T21:33:27.736Z"}
+{"level":"debug","message":"Beginning database schema validation","module":"boot","timestamp":"2026-07-03T21:33:28.934Z"}
+{"level":"info","message":"Successfully started","timestamp":"2026-07-03T21:33:28.939Z"}
+{"level":"info","message":"Executed query (SELECT COUNT(*) as count\n                       FROM information_schema.tables\n                       WHERE table_schema = ?\n                         AND table_name = ? [\"Qbox_47F25C\",\"players\"]) in 141.814ms'","module":"DBInterface","timestamp":"2026-07-03T21:33:29.077Z"}
+{"level":"info","message":"Executed query (SHOW COLUMNS IN players []) in 8.7074ms'","module":"DBInterface","timestamp":"2026-07-03T21:33:29.086Z"}
+{"level":"debug","message":"Database schema successfully validated","module":"boot","timestamp":"2026-07-03T21:33:29.086Z"}
+{"level":"debug","message":"1 failed to unload, likely was never loaded in the first place.","module":"player","timestamp":"2026-07-03T21:38:03.058Z"}

@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "general": {
+    "serverName": "GRID"
+  },
+  "server": {
+    "dataPath": "C:/GRID/txData/Qbox_47F25C.base/"
+  }
+}
